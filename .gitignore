@@ -1,0 +1,23 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/loop-fe/node_modules
+/loop-fe/.pnp
+/loop-fe/.pnp.js
+
+# testing
+/loop-fe/coverage
+
+# production
+/loop-fe/build
+
+# misc
+/loop-fe/.DS_Store
+/loop-fe/.env.local
+/loop-fe/.env.development.local
+/loop-fe/.env.test.local
+/loop-fe/.env.production.local
+
+/loop-fe/npm-debug.log*
+/loop-fe/yarn-debug.log*
+/loop-fe/yarn-error.log*
